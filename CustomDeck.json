@@ -1,0 +1,12 @@
+{
+  "id": "CustomDeck",
+  "name": "Custom Deck",
+  "display_name": "Custom Deck",
+  "author": ["dobrodeetel"],
+  "description": "A deck you set up yourself: one enhancement, edition and seal for every card, Erratic-style random ranks and suits, or a random enhancement, edition and seal on each card. Settings are in this mod's Config tab.",
+  "prefix": "cdeck",
+  "main_file": "CustomDeck.lua",
+  "priority": 0,
+  "badge_colour": "4BC292",
+  "version": "1.0.0"
+}
