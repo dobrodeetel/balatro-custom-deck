@@ -71,10 +71,18 @@ local function pick(list, seed)
   return pseudorandom_element(list, pseudoseed(seed)).key
 end
 
+-- our own deck back: assets/1x/back.png (71x95) and assets/2x/back.png (142x190)
+SMODS.Atlas {
+  key = 'back',
+  path = 'back.png',
+  px = 71,
+  py = 95,
+}
+
 SMODS.Back {
   key = 'custom',
-  -- the Painted Deck's picture from the game's own atlas (placeholder until we draw our own)
-  pos = { x = 4, y = 3 },
+  atlas = 'back',
+  pos = { x = 0, y = 0 },
   loc_txt = {
     ['default'] = {
       name = 'Custom Deck',

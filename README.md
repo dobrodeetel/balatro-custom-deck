@@ -44,7 +44,6 @@ English below.
 
 Проверено со Steamodded 26.1002.0 и Lovely 0.9.0 на Windows.
 
-Картинка колоды пока взята из самой игры (рубашка Расписной колоды).
 
 ## English
 
@@ -81,7 +80,6 @@ change.
 
 Tested with Steamodded 26.1002.0 and Lovely 0.9.0 on Windows.
 
-The deck picture is the game's own Painted Deck back for now.
 
 ## License
 
